@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Based on the image provided, here are the details for the brand card:\n\n1.  **Brand Name:** PROPEL EV\n2.  **Tagline:** Yes, it says: \"A step toward cleaner, sustainable mobility\"\n3.  **Description Text:** Yes. It reads: \"The future of mobility is becoming increasingly electric, and PROPEL EV represents an important step toward cleaner and more sustainable transportation solutions.\"\n4.  **Service Tags:** Yes, the visible tag is **SALES** (along with a \"2 MORE\" indicator suggesting additional tags).\n5.  **EV Badge:** Yes, there is a teal/cyan colored 'EV' badge with a lightning bolt icon in the top-right corner of the image area.\n6.  **Image Area Content:** The image area is a **solid color block / placeholder**. It is a uniform dark navy blue or charcoal rectangle without any photographic content.\n7.  **Photo Depiction:** N/A (It is not a real photo).",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1787244285,
+  "id": "20260821004442c5871edf544f4830",
+  "model": "glm-5v-turbo",
+  "object": "chat.completion",
+  "request_id": "20260821004442c5871edf544f4830",
+  "usage": {
+    "completion_tokens": 207,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 504,
+    "prompt_tokens_details": {
+      "cached_tokens": 1
+    },
+    "total_tokens": 711
+  }
+}

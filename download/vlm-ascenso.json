@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Based on the image provided, here are the details for the brand card:\n\n1.  **Brand Name:** **ASCENSO**\n2.  **Tagline:** Yes, it says: **\"Tyres built for demanding operating environments\"**\n3.  **Description Text:** Yes, a few words from the text: *\"Tyres play an important role in equipment productivity, safety, mobility, and operating efficiency...\"*\n4.  **Service Tags:** The visible tags at the bottom of this specific card are **SALES**, **SERVICE**, and **1 MORE** (indicating there is an additional tag not fully displayed).\n5.  **Image Area Content:** The image area at the top is a **solid color block / placeholder** (a uniform dark charcoal or navy blue rectangle). It is **not** a real photograph.\n6.  **Photo Depiction:** N/A (as it is a solid color block rather than a photo).",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1787244288,
+  "id": "20260821004446f0ba7cb7758d4e12",
+  "model": "glm-5v-turbo",
+  "object": "chat.completion",
+  "request_id": "20260821004446f0ba7cb7758d4e12",
+  "usage": {
+    "completion_tokens": 194,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 477,
+    "prompt_tokens_details": {
+      "cached_tokens": 2
+    },
+    "total_tokens": 671
+  }
+}

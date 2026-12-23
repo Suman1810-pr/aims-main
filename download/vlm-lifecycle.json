@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Based on the image provided, here are the answers to your questions:\n\n1.  **Heading/Title:** The main heading is **\"Sales. Service. Spare Parts. — All under one roof.\"** There is also a smaller, uppercase sub-heading above it that reads: **\"COMPLETE LIFECYCLE SUPPORT.\"**\n2.  **Main Message:** The text explains the company's long-term commitment to customers: *\"From the moment a customer considers a purchase to years of operation, our support continues. Choosing the right equipment is only the beginning of a long-term relationship.\"*\n3.  **Keywords:** Yes, it explicitly mentions **'Sales', 'Service', 'Spare Parts'** and the phrase **'All under one roof'** as part of the primary headline.\n4.  **Visual Design:**\n    *   **Layout:** It uses a clean, centered layout with three distinct white cards arranged horizontally.\n    *   **Colors:** The background is an off-white or light beige color. The text is primarily dark grey/black, with accents in a burnt orange or brownish-orange (used for the top label, icons, and the bottom button).\n    *   **Elements:** Each card features a simple line icon inside a soft orange square at the top (a shield for Sales, a wrench for Service, and a headset for Spare Parts & Support). Below the cards is a prominent orange \"REQUEST A QUOTE\" call-to-action button with an arrow.\n5.  **Design Quality:** It looks like a **deliberate, professionally designed section**. It is fully complete with balanced typography, consistent spacing, clear visual hierarchy, and intentional branding colors. It does not look broken or incomplete.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1787244292,
+  "id": "20260821004448043e87af464741bf",
+  "model": "glm-5v-turbo",
+  "object": "chat.completion",
+  "request_id": "20260821004448043e87af464741bf",
+  "usage": {
+    "completion_tokens": 351,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1571,
+    "prompt_tokens_details": {
+      "cached_tokens": 2
+    },
+    "total_tokens": 1922
+  }
+}

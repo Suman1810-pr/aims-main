@@ -1,0 +1,791 @@
+     1→# MASTER PROMPT — AIMS Group Website Build
+     2→
+     3→# AIMS Group – Website Content
+     4→
+     5→## Building Trust Through Equipment, Service & Solutions
+     6→
+     7→At AIMS Group, we are committed to providing dependable construction equipment, machinery, spare parts, lubricants, tyres, and electric mobility solutions to businesses across Gujarat and beyond.
+     8→
+     9→With a growing network of branches, experienced professionals, and a strong focus on customer service, we aim to be a trusted partner for businesses that depend on quality equipment and reliable after-sales support.
+    10→
+    11→Our portfolio brings together some of the most recognized names in the industry, including L&T Construction Equipment, Komatsu Equipment, Propel Industries, ExxonMobil Lubricants, ASCENSO Tyres, and PROPEL EV.
+    12→
+    13→From helping customers select the right equipment to providing servicing, genuine spare parts, lubrication solutions, tyres, and ongoing support, our approach is built around one simple objective: **helping our customers keep their businesses moving.**
+    14→
+    15→---
+    16→
+    17→# Our Products & Services
+    18→
+    19→## L&T Construction Equipment
+    20→
+    21→We provide comprehensive solutions for L&T Construction Equipment, supporting customers through the complete equipment lifecycle.
+    22→
+    23→### Sales
+    24→
+    25→Our sales team helps customers identify suitable L&T construction equipment based on their operational requirements, project needs, application, and business objectives.
+    26→
+    27→We focus on providing the right equipment solution along with professional guidance throughout the purchase process.
+    28→
+    29→### Service
+    30→
+    31→Reliable equipment performance depends on timely and professional service. Our service support is focused on helping customers maintain their machinery, minimize downtime, and achieve dependable operational performance.
+    32→
+    33→Our service team works to understand equipment requirements and provide responsive support for maintenance and service needs.
+    34→
+    35→### Spare Parts
+    36→
+    37→Genuine and appropriate spare parts play an important role in maintaining equipment performance and reliability.
+    38→
+    39→We support customers with spare-parts requirements for L&T construction equipment, helping them maintain their machinery and reduce unnecessary downtime.
+    40→
+    41→---
+    42→
+    43→# Komatsu Equipment
+    44→
+    45→Komatsu is recognized globally for its construction and heavy equipment solutions. We support customers with Komatsu equipment solutions along with service and spare-parts support.
+    46→
+    47→### Sales
+    48→
+    49→Our team assists customers in selecting Komatsu equipment suited to their application and operational requirements.
+    50→
+    51→We focus on understanding the customer's business before recommending an equipment solution.
+    52→
+    53→### Service
+    54→
+    55→Regular maintenance and professional service are essential for maximizing equipment availability and performance.
+    56→
+    57→Our service support helps customers address maintenance requirements and keep their Komatsu equipment operating efficiently.
+    58→
+    59→### Spare Parts
+    60→
+    61→We provide support for Komatsu spare-parts requirements, helping customers maintain their equipment with suitable replacement parts and dependable support.
+    62→
+    63→---
+    64→
+    65→# Propel Industries
+    66→
+    67→Propel Industries offers solutions for the crushing and screening industry and related applications.
+    68→
+    69→At AIMS Group, we support Propel customers through equipment sales, service, and spare-parts assistance.
+    70→
+    71→### Sales
+    72→
+    73→Our team helps customers understand their equipment requirements and identify suitable Propel solutions for their projects and operations.
+    74→
+    75→We focus on providing practical solutions based on application, capacity, operational requirements, and customer expectations.
+    76→
+    77→### Service
+    78→
+    79→Proper service and maintenance are essential for continuous equipment performance.
+    80→
+    81→Our service support is focused on helping customers maintain their Propel equipment, address service requirements, and reduce avoidable operational interruptions.
+    82→
+    83→### Spare Parts
+    84→
+    85→We support customers with spare-parts requirements for Propel equipment, helping maintain equipment reliability and operational continuity.
+    86→
+    87→---
+    88→
+    89→# ExxonMobil Lubricants
+    90→
+    91→Lubrication is an essential part of equipment maintenance and performance.
+    92→
+    93→Through our association with ExxonMobil Lubricants Pvt. Ltd., we provide lubrication solutions designed to support the demanding requirements of equipment, machinery, automotive, industrial, and other applications.
+    94→
+    95→### Sales
+    96→
+    97→Our team helps customers identify appropriate lubricant solutions according to their equipment and application requirements.
+    98→
+    99→We aim to provide dependable lubrication products backed by professional product guidance and customer support.
+   100→
+   101→### Service & Support
+   102→
+   103→Choosing the right lubricant is only one part of effective equipment maintenance.
+   104→
+   105→Our team supports customers with product guidance and application-related assistance, helping them understand lubrication requirements and select suitable solutions for their equipment.
+   106→
+   107→---
+   108→
+   109→# ASCENSO Tyres
+   110→
+   111→Tyres play an important role in equipment productivity, safety, mobility, and operating efficiency.
+   112→
+   113→Through ASCENSO Tyres, we support customers with tyre solutions for demanding operating environments.
+   114→
+   115→### Sales
+   116→
+   117→We help customers identify suitable ASCENSO tyre solutions according to their equipment, application, operating conditions, and requirements.
+   118→
+   119→Our objective is to make tyre selection simpler by understanding the customer's actual operating environment.
+   120→
+   121→### Service
+   122→
+   123→Our support extends beyond tyre sales.
+   124→
+   125→We assist customers with tyre-related requirements and provide service-oriented support to help them get dependable performance from their tyres.
+   126→
+   127→---
+   128→
+   129→# PROPEL EV
+   130→
+   131→The future of mobility is becoming increasingly electric, and PROPEL EV represents an important step toward cleaner and more sustainable transportation solutions.
+   132→
+   133→### Sales
+   134→
+   135→We provide customers with access to PROPEL EV solutions and assist them throughout the product-selection and purchase process.
+   136→
+   137→Our team helps customers understand available electric mobility solutions and identify options that align with their requirements.
+   138→
+   139→---
+   140→
+   141→# Why Choose AIMS Group?
+   142→
+   143→## Experience That Understands Your Business
+   144→
+   145→Equipment is a major investment. Customers need more than a product—they need a dependable partner who understands their operational requirements.
+   146→
+   147→At AIMS Group, we combine product knowledge, service support, spare-parts assistance, and customer-focused solutions to deliver value beyond the initial sale.
+   148→
+   149→## Complete Support
+   150→
+   151→Our relationship with customers does not end when a product is delivered.
+   152→
+   153→From sales and product selection to service, spare parts, lubrication, tyres, and ongoing support, we work to provide a comprehensive customer experience.
+   154→
+   155→## Strong Product Portfolio
+   156→
+   157→Our portfolio includes solutions from established brands across construction equipment, crushing and screening equipment, lubricants, tyres, and electric mobility.
+   158→
+   159→This enables us to serve customers across multiple applications and industries.
+   160→
+   161→## Customer-Focused Approach
+   162→
+   163→Every customer has different requirements.
+   164→
+   165→We take the time to understand the application, operating environment, equipment needs, and business objectives before recommending solutions.
+   166→
+   167→## Local Presence
+   168→
+   169→Our branch network enables us to stay closer to our customers and provide accessible support across key locations in Gujarat.
+   170→
+   171→---
+   172→
+   173→# About AIMS Group
+   174→
+   175→AIMS Group is a growing business group focused on equipment, machinery, service, spare parts, lubricants, tyres, and mobility solutions.
+   176→
+   177→Our operations are supported by a team of professionals who understand the importance of reliable products, responsive service, and long-term customer relationships.
+   178→
+   179→The group has built its presence around serving customers with practical solutions and dependable support.
+   180→
+   181→Our business is driven by the belief that successful customer relationships are built through trust, transparency, product knowledge, and consistent service.
+   182→
+   183→### Company Overview
+   184→
+   185→AIMS Group brings together multiple businesses and capabilities under a common commitment to customer service and business growth.
+   186→
+   187→Our focus areas include:
+   188→
+   189→* Construction equipment
+   190→* Heavy equipment
+   191→* Crushing and screening solutions
+   192→* Equipment service
+   193→* Genuine spare parts
+   194→* Lubricants
+   195→* Tyres
+   196→* Electric mobility solutions
+   197→
+   198→We work with customers across different industries and applications, helping them select products and services that support their day-to-day operations.
+   199→
+   200→---
+   201→
+   202→# Our Mission
+   203→
+   204→Our mission is to provide reliable products, professional service, and practical solutions that help our customers achieve greater productivity and operational efficiency.
+   205→
+   206→We strive to build long-term relationships by understanding customer requirements, delivering dependable support, and continuously improving the way we serve our customers.
+   207→
+   208→---
+   209→
+   210→# Our Vision
+   211→
+   212→Our vision is to become a trusted and recognized name in equipment, machinery, service, and mobility solutions by building a strong customer-focused organization with a reputation for reliability, professionalism, and long-term value.
+   213→
+   214→We aim to continuously expand our capabilities, strengthen our customer relationships, and grow responsibly alongside the industries we serve.
+   215→
+   216→---
+   217→
+   218→# Our Organizational Values
+   219→
+   220→## Customer First
+   221→
+   222→Our customers are at the center of everything we do. We focus on understanding their requirements and delivering solutions that create genuine value.
+   223→
+   224→## Integrity
+   225→
+   226→We believe long-term relationships are built on honesty, transparency, and ethical business practices.
+   227→
+   228→## Reliability
+   229→
+   230→Our customers depend on their equipment and businesses depend on continuous operations. We work to provide dependable products and responsive support.
+   231→
+   232→## Professionalism
+   233→
+   234→We believe every interaction should reflect knowledge, responsibility, respect, and professionalism.
+   235→
+   236→## Teamwork
+   237→
+   238→Strong results come from people working together. We encourage collaboration, communication, and shared responsibility across our organization.
+   239→
+   240→## Continuous Improvement
+   241→
+   242→We believe there is always a better way to serve customers. We continuously work toward improving our processes, knowledge, service, and capabilities.
+   243→
+   244→---
+   245→
+   246→# Our Journey
+   247→
+   248→AIMS Group has been building its presence through a combination of industry relationships, customer trust, product knowledge, and service capabilities.
+   249→
+   250→Over the years, our focus has remained consistent: understand the customer, provide the right solution, and remain available after the sale.
+   251→
+   252→With a growing team, expanding customer base, and presence across multiple locations, we continue to strengthen our capabilities and build the foundation for sustainable long-term growth.
+   253→
+   254→**Note:** Specific company history, founding year, milestones, and major expansion dates should be added once officially provided by the company.
+   255→
+   256→---
+   257→
+   258→# Our Presence
+   259→
+   260→AIMS Group has a growing branch network designed to provide customers with convenient access to our products and services.
+   261→
+   262→Our locations include:
+   263→
+   264→* Ahmedabad – Head Office
+   265→* Vadodara
+   266→* Surat
+   267→* Chikhali
+   268→* Rajkot
+   269→* Bhuj
+   270→
+   271→## Ahmedabad – Head Office
+   272→
+   273→A/7, Ratna Business Hub,
+   274→Opp. BP Petrol Pump,
+   275→Sanathal Changodar Road, Navapura,
+   276→Ahmedabad – 382210, Gujarat
+   277→
+   278→Our other branch addresses and branch-specific contact details will be updated with the company's official information.
+   279→
+   280→---
+   281→
+   282→# Our Leadership & Management
+   283→
+   284→AIMS Group is supported by an experienced leadership and management team focused on business growth, customer relationships, operational excellence, and organizational development.
+   285→
+   286→## Directors
+   287→
+   288→### Kamal Patel
+   289→
+   290→Director
+   291→
+   292→### Apruv Patel
+   293→
+   294→Director
+   295→
+   296→### Jayesh Patel
+   297→
+   298→Director
+   299→
+   300→### Grathit Patel
+   301→
+   302→Director
+   303→
+   304→### Rohit Patel
+   305→
+   306→Director
+   307→
+   308→## Management Team
+   309→
+   310→### Yug Trivedi
+   311→
+   312→Finance Head
+   313→
+   314→### Kunal Raval
+   315→
+   316→HR Head
+   317→
+   318→Our leadership and management team works collectively to strengthen the organization's capabilities, develop our people, improve customer service, and support sustainable business growth.
+   319→
+   320→---
+   321→
+   322→# AIMS Group of Companies
+   323→
+   324→AIMS Group comprises multiple businesses working across different areas of the equipment, infrastructure, and solutions ecosystem.
+   325→
+   326→## AIMS Sales and Services Pvt. Ltd.
+   327→
+   328→AIMS Sales and Services Pvt. Ltd. focuses on sales and service solutions, supporting customers with equipment, machinery, service requirements, and related business needs.
+   329→
+   330→The company works with customers to provide dependable product support and after-sales assistance.
+   331→
+   332→## AIMS Corporation
+   333→
+   334→AIMS Corporation is part of the wider AIMS Group and contributes to the group's business operations and customer-focused solutions.
+   335→
+   336→Its role within the group supports the broader objective of providing products, services, and solutions to customers across relevant industries.
+   337→
+   338→## AEON Infra Solutions
+   339→
+   340→AEON Infra Solutions is part of the AIMS Group and contributes to the group's infrastructure and solutions-focused activities.
+   341→
+   342→The company is positioned as part of the group's broader commitment to serving infrastructure and industrial requirements.
+   343→
+   344→## AIMS Group / Infra Solutions
+   345→
+   346→The AIMS Group brings together its businesses and capabilities with a shared focus on customer service, dependable solutions, and long-term business relationships.
+   347→
+   348→Together, the group companies enable AIMS to serve customers across a broader range of products, services, and applications.
+   349→
+   350→---
+   351→
+   352→# Our Strength in Numbers
+   353→
+   354→Our growing organization reflects the trust and relationships we have built with customers and partners.
+   355→
+   356→### 6+ Years of Experience
+   357→
+   358→Years of experience supporting customers with equipment, products, service, and solutions.
+   359→
+   360→### 100+ Employees
+   361→
+   362→A growing team of professionals working across business functions and locations.
+   363→
+   364→### 1,500+ Customers
+   365→
+   366→A growing customer network built through long-term relationships and service.
+   367→
+   368→**These figures should be officially confirmed before being published on the website.**
+   369→
+   370→---
+   371→
+   372→# Awards & Achievements
+   373→
+   374→Our achievements reflect the trust of our customers, partners, and industry associates.
+   375→
+   376→We believe every milestone is a result of teamwork, commitment, customer relationships, and consistent performance.
+   377→
+   378→The website will showcase our major awards, recognitions, certificates, and achievements, including the award name, year/date, description, and relevant photographs.
+   379→
+   380→**Official award details and supporting photographs should be provided by the company before publication.**
+   381→
+   382→---
+   383→
+   384→# Service & After-Sales Support
+   385→
+   386→We believe that purchasing equipment is the beginning of a long-term relationship—not the end.
+   387→
+   388→Our service support is focused on helping customers maintain their equipment and reduce operational interruptions.
+   389→
+   390→Our approach includes:
+   391→
+   392→* Equipment service support
+   393→* Preventive maintenance assistance
+   394→* Service-related guidance
+   395→* Spare-parts support
+   396→* Product-related assistance
+   397→* Lubrication support
+   398→* Tyre-related support
+   399→* Customer-focused after-sales assistance
+   400→
+   401→Our objective is to help customers maintain their equipment and get dependable value throughout its operating life.
+   402→
+   403→---
+   404→
+   405→# Spare Parts Support
+   406→
+   407→The availability of suitable spare parts is essential for maintaining equipment uptime.
+   408→
+   409→AIMS Group supports customers with spare-parts requirements across the brands and equipment categories we represent.
+   410→
+   411→We focus on helping customers identify the required parts and obtain appropriate support as efficiently as possible.
+   412→
+   413→Whether it is routine maintenance or a replacement requirement, our team is available to assist customers with their spare-parts needs.
+   414→
+   415→---
+   416→
+   417→# Equipment Solutions
+   418→
+   419→Choosing the right equipment can have a direct impact on productivity, operating costs, project timelines, and overall business performance.
+   420→
+   421→Our team works with customers to understand:
+   422→
+   423→* The type of application
+   424→* Project requirements
+   425→* Operating environment
+   426→* Equipment utilization
+   427→* Capacity requirements
+   428→* Service expectations
+   429→* Maintenance requirements
+   430→* Long-term business objectives
+   431→
+   432→Based on these requirements, we help customers explore suitable equipment solutions from our portfolio.
+   433→
+   434→---
+   435→
+   436→# Industries & Applications
+   437→
+   438→Our products and solutions are designed to support customers across a range of equipment-intensive and industrial applications.
+   439→
+   440→Our portfolio can support requirements related to:
+   441→
+   442→* Construction
+   443→* Infrastructure
+   444→* Mining and quarrying
+   445→* Crushing and screening
+   446→* Material handling
+   447→* Heavy equipment operations
+   448→* Industrial applications
+   449→* Commercial and fleet operations
+   450→* Equipment maintenance
+   451→* Electric mobility
+   452→
+   453→Specific industry and application descriptions can be expanded based on the company's actual customer segments and project portfolio.
+   454→
+   455→---
+   456→
+   457→# Customer Commitment
+   458→
+   459→At AIMS Group, we understand that every customer relationship is different.
+   460→
+   461→Our commitment is to provide:
+   462→
+   463→**The Right Product**
+   464→Solutions aligned with the customer's application and requirements.
+   465→
+   466→**The Right Support**
+   467→Responsive service and assistance throughout the customer journey.
+   468→
+   469→**The Right Partnership**
+   470→A long-term relationship built on trust, transparency, and reliability.
+   471→
+   472→We measure our success not only by the products we sell, but also by the relationships we build and the support we provide after the sale.
+   473→
+   474→---
+   475→
+   476→# Enquire With Us
+   477→
+   478→Looking for construction equipment, machinery, spare parts, lubricants, tyres, or electric mobility solutions?
+   479→
+   480→Our team is ready to understand your requirement and help you identify a suitable solution.
+   481→
+   482→Whether you need a new equipment solution, service support, spare parts, lubricant requirements, tyre solutions, or information about PROPEL EV, connect with our team.
+   483→
+   484→### Quick Enquiry
+   485→
+   486→Please share:
+   487→
+   488→* Name
+   489→* Email
+   490→* Mobile Number
+   491→* Product / Service Requirement
+   492→* Message
+   493→
+   494→Our team will review your requirement and get in touch with you.
+   495→
+   496→---
+   497→
+   498→# Product & Service Enquiry
+   499→
+   500→Tell us what you are looking for.
+   501→
+   502→Whether you are planning to purchase new equipment, require service support, need spare parts, are looking for lubricant or tyre solutions, or want to explore electric mobility options, our team can assist you.
+   503→
+   504→**Submit your requirement today and let our team help you find the right solution.**
+   505→
+   506→---
+   507→
+   508→# Visit Us
+   509→
+   510→Our growing branch network allows us to remain closer to our customers across Gujarat.
+   511→
+   512→### Ahmedabad – Head Office
+   513→
+   514→A/7, Ratna Business Hub,
+   515→Opp. BP Petrol Pump,
+   516→Sanathal Changodar Road, Navapura,
+   517→Ahmedabad – 382210, Gujarat
+   518→
+   519→### Other Locations
+   520→
+   521→Vadodara
+   522→Surat
+   523→Chikhali
+   524→Rajkot
+   525→Bhuj
+   526→
+   527→Complete branch addresses, phone numbers, WhatsApp details, and official email information will be added once confirmed by the company.
+   528→
+   529→---
+   530→
+   531→# Connect With AIMS Group
+   532→
+   533→Have a product enquiry?
+   534→
+   535→Need equipment service?
+   536→
+   537→Looking for spare parts?
+   538→
+   539→Want to know more about lubricants, tyres, or electric mobility solutions?
+   540→
+   541→**We're here to help.**
+   542→
+   543→Get in touch with AIMS Group and speak with our team about your requirement.
+   544→
+   545→**AIMS Group — Equipment, Service & Solutions You Can Rely On.**
+   546→
+   547→---
+   548→
+   549→# Suggested Website Taglines
+   550→
+   551→**Primary:**
+   552→**Powering Businesses with Equipment, Service & Solutions**
+   553→
+   554→**Alternative:**
+   555→**Your Trusted Partner in Equipment & Industrial Solutions**
+   556→
+   557→**Alternative:**
+   558→**The Right Equipment. The Right Support. The Right Partnership.**
+   559→
+   560→**Alternative:**
+   561→**Built on Trust. Driven by Service. Focused on Your Success.**
+   562→
+   563→---
+   564→
+   565→# Suggested Short Company Introduction
+   566→
+   567→AIMS Group is a growing organization providing construction equipment, machinery, service, spare parts, lubricants, tyres, and electric mobility solutions. With a customer-focused approach and a growing presence across Gujarat, we work with leading industry brands to provide reliable products and professional support throughout the customer journey.
+   568→
+   569→---
+   570→
+   571→# Suggested Short About Us
+   572→
+   573→AIMS Group is built around a simple philosophy: provide the right products, deliver dependable service, and build relationships that last.
+   574→
+   575→Our portfolio spans construction equipment, heavy machinery, crushing and screening solutions, lubricants, tyres, and electric mobility. Supported by an experienced team and growing branch network, we work closely with customers to understand their requirements and provide practical solutions.
+   576→
+   577→Our focus remains on customer satisfaction, reliability, professionalism, and continuous improvement.
+   578→
+   579→---
+   580→
+   581→# Suggested Call-to-Action Content
+   582→
+   583→**Need the Right Equipment or Service Support?**
+   584→
+   585→Talk to our team today.
+   586→
+   587→**Explore Products**
+   588→**Request a Quote**
+   589→**Enquire Now**
+   590→**Contact Our Team**
+   591→**Get Service Support**
+   592→**Request Spare Parts**
+   593→
+   594→---
+   595→
+   596→# Footer Company Description
+   597→
+   598→AIMS Group provides equipment, machinery, service, spare parts, lubricants, tyres, and electric mobility solutions through a growing network across Gujarat. We are committed to delivering dependable products, professional support, and long-term value to our customers.
+   599→
+   600→**AIMS Group — Your Trusted Partner in Equipment & Solutions.**
+   601→
+   602→---
+   603→
+   604→## Important Content That Still Needs Official Company Information
+   605→
+   606→The uploaded checklist does not contain enough information to safely create the following details, so these should **not be invented**:
+   607→
+   608→* Detailed company history/founding story
+   609→* Exact mission/vision approved by management
+   610→* Detailed descriptions of each group company
+   611→* Vadodara branch address
+   612→* Surat branch address
+   613→* Chikhali branch address
+   614→* Rajkot branch address
+   615→* Bhuj branch address
+   616→* Main phone number
+   617→* WhatsApp number
+   618→* Official email address
+   619→* Branch-wise phone numbers
+   620→* Awards and achievement details
+   621→* Award years/dates
+   622→* Award descriptions
+   623→* Customer/project-specific claims
+   624→* Product specifications
+   625→* Machinery models and technical specifications
+   626→* Brand-specific claims that require authorization
+   627→* Google Business Profile link
+   628→
+   629→The checklist specifically identifies these as information still required from the client.
+   630→
+   631→The confirmed information currently available includes the six business/brand categories and their sales/service/spare-parts scope, the listed management team, the three group companies, the stated company highlights, and the Ahmedabad head-office address.
+   632→
+   633→
+   634→---
+   635→
+   636→## ROLE & OBJECTIVE
+   637→
+   638→You are an expert web designer and front-end developer. Build a complete, production-ready, fully responsive multi-page corporate website for **AIMS Group**, a B2B distributor of construction equipment, machinery, spare parts, lubricants, tyres, and electric mobility solutions across Gujarat, India.
+   639→
+   640→**Hard rule: Use only the content in the attached "AIMS Group – Website Content" document.** Do not invent phone numbers, emails, branch addresses (other than the confirmed Ahmedabad HO), award details, founding dates, customer counts, or any other fact not explicitly present in that document. Where the document flags something as "pending official confirmation," render a clearly marked placeholder (e.g. "Details coming soon") instead of fabricating it.
+   641→
+   642→---
+   643→
+   644→## 1. COMPANY CONTEXT
+   645→
+   646→- **Company:** AIMS Group — equipment, machinery, service, spare parts, lubricants, tyres, and EV mobility solutions
+   647→- **Brands represented:** L&T Construction Equipment, Komatsu Equipment, Propel Industries, ExxonMobil Lubricants, ASCENSO Tyres, PROPEL EV
+   648→- **Audience:** contractors, construction companies, quarry/mining operators, infrastructure firms, fleet owners, industrial buyers — B2B, considered purchases, relationship-driven
+   649→- **Primary site goals:** build credibility as a multi-brand authorized partner, make it effortless to enquire (general + product-specific), and showcase local presence across Gujarat
+   650→- **Confirmed HQ:** A/7, Ratna Business Hub, Opp. BP Petrol Pump, Sanathal Changodar Road, Navapura, Ahmedabad – 382210, Gujarat
+   651→- **Other branches (name only, no address yet):** Vadodara, Surat, Chikhali, Rajkot, Bhuj
+   652→
+   653→---
+   654→
+   655→## 2. SITEMAP — 15 pages live now, 1 optional/held-back
+   656→
+   657→| # | Page | URL slug | Content source (section in doc) |
+   658→|---|------|----------|----------------------------------|
+   659→| 1 | Home | `/` | Intro/hero, brand strip, "why choose us" summary, taglines |
+   660→| 2 | About Us | `/about` | About AIMS Group, Mission, Vision, Our Journey, Strength in Numbers |
+   661→| 3 | Why Choose AIMS | `/why-aims` | "Why Choose AIMS Group?" section |
+   662→| 4 | Leadership & Group Companies | `/company` | Directors, Management Team, AIMS Sales & Services, AIMS Corporation, AEON Infra Solutions |
+   663→| 5 | Products & Brands (hub) | `/products` | Overview linking to the 6 brand pages below |
+   664→| 6 | L&T Construction Equipment | `/products/lt-construction-equipment` | L&T section (Sales/Service/Spare Parts) |
+   665→| 7 | Komatsu Equipment | `/products/komatsu-equipment` | Komatsu section |
+   666→| 8 | Propel Industries | `/products/propel-industries` | Propel Industries section |
+   667→| 9 | ExxonMobil Lubricants | `/products/exxonmobil-lubricants` | ExxonMobil section |
+   668→| 10 | ASCENSO Tyres | `/products/ascenso-tyres` | ASCENSO section |
+   669→| 11 | PROPEL EV | `/products/propel-ev` | PROPEL EV section |
+   670→| 12 | Service & Spare Parts Support | `/service-support` | "Service & After-Sales Support" + "Spare Parts Support" |
+   671→| 13 | Industries & Applications | `/industries` | "Industries & Applications" section |
+   672→| 14 | Our Presence | `/locations` | "Our Presence" / "Visit Us" |
+   673→| 15 | Contact / Enquiry | `/contact` | "Enquire With Us" + "Product & Service Enquiry" |
+   674→| 16 (held back) | Awards & Achievements | `/awards` | Build the template now, keep unpublished/hidden from nav until the client supplies real award data |
+   675→
+   676→Each brand page (6–11) should reuse one consistent template with three fixed blocks — **Sales / Service / Spare Parts (or Service & Support for Lubricants, Sales only for PROPEL EV)** — since the source content is already structured that way per brand.
+   677→
+   678→---
+   679→
+   680→## 3. DESIGN SYSTEM
+   681→
+   682→### Visual direction
+   683→Concept: **"Precision Steel"** — an engineered, blueprint-adjacent aesthetic that signals heavy-industry credibility without copying the yellow/black look already owned by Komatsu, L&T, and CAT. Angular, chamfered section dividers (like a cut steel edge) instead of soft rounded corners. Generous whitespace so it reads premium, not cluttered, despite the amount of content.
+   684→
+   685→### Color palette
+   686→
+   687→| Role | Hex | Usage |
+   688→|---|---|---|
+   689→| Primary / Graphite Base | `#1C232B` | Header, footer, dark section backgrounds, primary text on light bg |
+   690→| Secondary / Steel Gray | `#3A4552` | Secondary backgrounds, card borders, muted UI elements |
+   691→| Background / Warm Off-White | `#F5F3EF` | Page background (warmer than pure white — feels like technical paper, not a generic template) |
+   692→| Accent — Copper/Rust | `#C9762B` | Primary CTA buttons, links, highlights, active nav state |
+   693→| Accent — Copper Dark (hover) | `#A85F1F` | Button hover/active states |
+   694→| Accent — Electric Teal (EV only) | `#1FAE83` | Used exclusively on the PROPEL EV page and its nav entry/badge — visually separates the future-mobility line from the heavy-equipment line |
+   695→| Success/Neutral text | `#5B6672` | Body copy on light backgrounds where full black feels too heavy |
+   696→
+   697→Do not use bright safety-yellow anywhere — it's the signature color of the OEM brands AIMS distributes, and using it would make AIMS look like a sub-brand rather than the independent group.
+   698→
+   699→### Typography
+   700→- **Headings:** Space Grotesk (or Archivo, if unavailable) — geometric, slightly technical, confident at large sizes
+   701→- **Body:** Inter (or IBM Plex Sans as an alternate) — highly legible, professional, quietly technical
+   702→- **Scale:** large, confident H1s on hero sections (48–64px desktop), generous line-height on body copy (1.6–1.7) given how text-dense the source content is
+   703→
+   704→### UI & layout notes
+   705→- Angled/chamfered dividers between major sections instead of straight or curved lines
+   706→- Card components for each brand, each service pillar, each branch — consistent radius (small, ~4px, not fully rounded — reinforces the "engineered" feel)
+   707→- Subtle blueprint-grid texture allowed in hero backgrounds at low opacity, never behind body text
+   708→- Icons: thin-line, technical/outline style (not filled, not playful) for service pillars (Sales / Service / Spare Parts)
+   709→- All interactive elements need a visible focus state and minimum 4.5:1 text contrast against their background
+   710→
+   711→### Imagery guidance
+   712→Use real or stock photography of heavy equipment, job sites, service technicians, and tyres/lubricant products in warm, natural lighting — avoid generic "handshake" stock photography. For PROPEL EV, use clean, bright, minimal imagery to contrast with the heavier industrial tone elsewhere.
+   713→
+   714→---
+   715→
+   716→## 4. GLOBAL COMPONENTS
+   717→
+   718→- **Header:** logo left, primary nav (Home, About, Products ▾ mega-menu with all 6 brands + icons, Services, Industries, Locations, Contact), a persistent "Quick Enquiry" button in the accent copper color, right-aligned
+   719→- **Products mega-menu:** 6 brand entries, each with a one-line descriptor pulled from the doc; PROPEL EV entry gets the teal accent to stand out as the "future mobility" item
+   720→- **Footer:** Footer Company Description (from doc), quick links to all pages, HQ address, social placeholders, taglines rotation, "Suggested Call-to-Action" buttons (Explore Products / Request a Quote / Enquire Now)
+   721→- **Sticky/floating Quick Enquiry CTA** on mobile (bottom bar): Name, Email, Mobile, Product/Service Requirement, Message — matches the "Quick Enquiry" fields in the doc exactly
+   722→- **Dedicated Contact page form:** the fuller "Product & Service Enquiry" fields
+   723→- Do **not** hardcode a phone number, WhatsApp number, or email anywhere — leave the contact-method icons present but pointing to placeholder states until the client confirms real details
+   724→
+   725→---
+   726→
+   727→## 5. PAGE-BY-PAGE BUILD BRIEF
+   728→
+   729→**Home (`/`)**
+   730→Hero with primary tagline ("Powering Businesses with Equipment, Service & Solutions") + short company intro. Strip of all 6 brand logos/names linking to their pages. 3–4 card summary of "Why Choose AIMS Group." Snapshot stats (6+ years, 100+ employees, 1,500+ customers) — clearly note these are pending official confirmation if the builder tool renders a "draft" flag. Closing CTA block using the suggested CTA content.
+   731→
+   732→**About Us (`/about`)**
+   733→Full About AIMS Group copy, Mission, Vision, Our Journey (with the note that history/milestones are pending), Strength in Numbers section.
+   734→
+   735→**Why Choose AIMS (`/why-aims`)**
+   736→Five cards: Experience, Complete Support, Strong Product Portfolio, Customer-Focused Approach, Local Presence — copy directly from doc.
+   737→
+   738→**Leadership & Group Companies (`/company`)**
+   739→Director grid (5 names, "Director" title each), Management team (Finance Head, HR Head), then the 3 group companies (AIMS Sales and Services, AIMS Corporation, AEON Infra Solutions) as cards.
+   740→
+   741→**Products hub (`/products`)**
+   742→Intro paragraph, then 6 clickable brand cards (logo/name/one-liner) routing to each brand page.
+   743→
+   744→**6 brand pages**
+   745→Shared template: brand intro paragraph → Sales block → Service block → Spare Parts block (or the brand's equivalent structure). End each with an enquiry CTA pre-filled/tagged to that brand.
+   746→
+   747→**Service & Spare Parts Support (`/service-support`)**
+   748→Combine the "Service & After-Sales Support" bullet list and "Spare Parts Support" copy into one page with two clear sections.
+   749→
+   750→**Industries & Applications (`/industries`)**
+   751→Grid/list of the industries served, from the doc.
+   752→
+   753→**Our Presence (`/locations`)**
+   754→HQ address with an embedded map placeholder; list the 5 other branch cities as "address to be added." Do not invent addresses.
+   755→
+   756→**Contact (`/contact`)**
+   757→Two forms: Quick Enquiry (short) and Product & Service Enquiry (fuller), matching field lists in the doc exactly. Include the HQ address block again here.
+   758→
+   759→**Awards (`/awards`, unpublished)**
+   760→Build the template (title, year, description, photo placeholder) but keep it out of primary navigation and unpublished until real award data is supplied.
+   761→
+   762→---
+   763→
+   764→## 6. CONTENT RULES
+   765→
+   766→- Lightly edit doc copy for on-page scannability (shorter paragraphs, bullet breakouts) but do not change facts or add claims
+   767→- Anywhere the source doc explicitly lists something as "should not be invented" (branch addresses besides HQ, phone/email, award details, company history, product specs, brand-authorization claims), render an honest placeholder instead of guessing
+   768→- Keep brand names (L&T, Komatsu, Propel Industries, ExxonMobil, ASCENSO, PROPEL EV) exactly as given — do not alter or abbreviate incorrectly
+   769→
+   770→---
+   771→
+   772→## 7. SEO & TECHNICAL
+   773→
+   774→- Unique `<title>` and meta description per page, written from that page's own content (don't reuse across brand pages)
+   775→- Descriptive alt text on every image, especially equipment/brand photography
+   776→- Mobile-first responsive layout; test nav collapse and mega-menu behavior on small screens
+   777→- Fast-loading, accessible (WCAG AA contrast minimum), semantic HTML headings (one H1 per page)
+   778→
+   779→---
+   780→
+   781→## 8. TONE OF VOICE
+   782→
+   783→Professional, consultative, and measured — matches the source copy exactly: confident about capability, honest about being a "growing" organization, never overstating claims that aren't confirmed. Avoid hype language ("#1," "best in Gujarat," "unmatched") that isn't already in the source document.
+   784→
+   785→---
+   786→
+   787→## 9. HOW TO USE THIS PROMPT
+   788→
+   789→1. Paste this entire prompt into your chosen AI website builder or share it with your dev/design team.
+   790→2. Attach the "AIMS Group – Website Content" document as the content source in the same message/session.
+   791→3. If the tool asks for a starting point, start with the Home page, then the Products hub, then the 6 brand pages, then the remaining pages — in that order, since Products is the most content-heavy section.
